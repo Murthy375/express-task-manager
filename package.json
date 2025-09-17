@@ -1,0 +1,25 @@
+{
+  "name": "express-task-manager",
+  "version": "1.0.0",
+  "description": "task-manager in express.js",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "task-manager",
+    "backend",
+    "RESTful-API",
+    "express.js"
+  ],
+  "author": "Sridhar Murthy K Chandra",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.1"
+  }
+}

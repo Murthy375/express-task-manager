@@ -1,0 +1,11 @@
+// update
+{ 
+    "title": "Buy almond milk", 
+    "completed": true 
+}
+
+// add
+{ 
+    "title": "Eat healthy", 
+    "completed": false 
+}
